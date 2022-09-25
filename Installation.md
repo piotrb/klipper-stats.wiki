@@ -1,4 +1,4 @@
-You need to set up Prometheus + Grafana
+# Pre Step: You need to set up Prometheus + Grafana
 
 My fork has some minor changes making life easier a bit .. 
 
@@ -18,7 +18,7 @@ Once you have that going and you can confirm that node-exporter is actually gett
 
 ...
 
-## Step 1: docker-compose up -d
+# Step 1: docker-compose up -d
 
 (all the defaults should just work, there really isn't much config here)
 
@@ -29,7 +29,7 @@ You can edit the envs in the docker-compose.yml file
 
 (obviously if you change any of these, restart the daemon .. `docker-compose up -d`)
 
-## Step 2: register it with prometheus
+# Step 2: register it with prometheus
 
 In your `prometheus-grafana-raspberry-pi` folder .. edit the `prometheus/prometheus.yml` file
 
@@ -45,6 +45,6 @@ in the `scrape_configs` section add a new entry at the bottom
 again here the `3030` is the Port you set the daemon to run on .. 
 And since this is a container .. we're just exposing the 3030 port back onto the host in the other docker-compose file .. so its accessible via 3030 on the host once again (thus the special `172.17.0.1` ip address)
 
-## Step 3: the hard part .. ish .. 
+# Step 3: the hard part .. ish .. 
 
 Actually set up your dashboards in grafana .. there is a bit of a learning curve there .. but your moonraker metrics should be available in there now .. 
