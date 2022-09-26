@@ -48,3 +48,7 @@ And since this is a container .. we're just exposing the 3030 port back onto the
 # Step 3: the hard part .. ish .. 
 
 Actually set up your dashboards in grafana .. there is a bit of a learning curve there .. but your moonraker metrics should be available in there now .. 
+
+Or go the easy way .. and import my dashboard as a base .. 
+
+You can find examples here: https://github.com/piotrb/klipper-stats/tree/main/examples
